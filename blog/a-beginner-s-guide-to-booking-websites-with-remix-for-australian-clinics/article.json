@@ -1,0 +1,25 @@
+{
+  "title": "A beginner's guide to booking websites with Remix for Australian clinics",
+  "seoTitle": "A beginner's guide to booking websites with Remix for clinics",
+  "description": "Choose which visits patients can book online and check that your Remix website confirms an appointment only when the clinic’s diary accepts it.",
+  "date": "2026-12-25",
+  "updated": "",
+  "author": {
+    "bio": "",
+    "link": "",
+    "name": "Sam Donegan",
+    "role": "Founder",
+    "picture": ""
+  },
+  "main": {
+    "alt": "Australian clinic receptionist shows a patient a confirmed appointment on the Remix booking website",
+    "url": "./images/australian-clinic-receptionist-shows-a-patient-a-confirmed-a.jpg",
+    "name": "australian-clinic-receptionist-shows-a-patient-a-confirmed-a.jpg",
+    "type": "image/jpeg",
+    "bytes": 101711,
+    "width": 1200,
+    "height": 630,
+    "sha256": "b3da651a30961598648714282e2bf4acc021435d6fda3e992d6e9c58fa4cdf8a",
+    "caption": ""
+  }
+}
