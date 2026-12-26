@@ -1,0 +1,41 @@
+.blog {
+  max-width: 42rem;
+  margin: 1.5rem auto 4rem;
+  padding: 0 0.6rem;
+  overflow-wrap: anywhere;
+}
+
+.blog nav { margin-bottom: 1rem; }
+.blog small, .blog figcaption { color: #484848; font-size: 1rem; }
+.blog p { line-height: 1.5; }
+.blog img { max-width: 100%; height: auto; }
+.blog figure { margin: 1.5rem 0; }
+.blog figcaption { margin-top: 0.4rem; font-style: italic; }
+
+.summary, .blog footer {
+  display: flow-root;
+  border-top: 1px solid #ccc;
+  padding-top: 1.25rem;
+  margin: 1.5rem 0;
+}
+.summary img { float: right; width: 30%; margin: 0 0 1rem 1.25rem; }
+.summary h2 { margin: 0 0 0.6rem; }
+
+.blog header p, .body { font-size: 1.125rem; line-height: 1.55; }
+.byline { display: flex; align-items: center; gap: 0.8rem; line-height: 1.45; }
+.byline img { flex-shrink: 0; border-radius: 50%; height: 48px; object-fit: cover; }
+.body { margin: 2rem 0; }
+.body :is(h2, h3, h4) { margin: 1.5em 0 0.5em; line-height: 1.2; }
+.body :is(ol, ul) { padding-left: 1.5em; }
+.body p:has(> img:only-child) { margin-bottom: 0; }
+.body p:has(> img:only-child) + p:has(> em:only-child) { margin-top: 0; color: #484848; font-size: 1rem; }
+.body blockquote { margin: 1.5em 0; padding-left: 1em; border-left: 3px solid #aaa; }
+.body pre { background: #f4f4f4; padding: 1rem; white-space: pre-wrap; font-size: 0.9rem; }
+.body table { border-collapse: collapse; width: 100%; text-align: left; }
+.body :is(th, td) { padding: 0.4em; border: 1px solid #bbb; }
+.body th { background: #f4f4f4; }
+
+@media (max-width: 32rem) {
+  .summary img { float: none; width: 100%; margin-left: 0; }
+  .body table { display: block; overflow-x: auto; overflow-wrap: normal; }
+}
